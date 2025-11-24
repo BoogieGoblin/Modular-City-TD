@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: cc291877227b1df41b31448f484cb36f
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Rowdies
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 4b3f55c78156d1443947a057dc2c59cc, type: 3}
+  - {fileID: 12800000, guid: bcc481979da72ee46b05a43e5b56959f, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
